@@ -16,7 +16,7 @@
 
 [Verkefni 4](https://youtu.be/F_l409mVSgg)
 
-Við erum búnir með næstum alla grafík, bara menu eftir og nokkrir smáhlutir, tekur enga stund. Þurfum að setja saman nokkur level og setja upp ferð á milli levela.
+Við erum búnir með næstum alla grafík, bara menu eftir og nokkrir smáhlutir. Þurfum að setja saman nokkur level og setja upp ferð á milli levela. Einhver vinna eftir í óvinum.
 
 ## Söfn
 
