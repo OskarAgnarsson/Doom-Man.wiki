@@ -12,4 +12,12 @@
 
 ## Myndband
 
-[Youtube link](https://youtu.be/UZzr34b-704)
+[Verkefni 3](https://youtu.be/UZzr34b-704)
+
+[Verkefni 4](https://youtu.be/F_l409mVSgg)
+
+Við erum búnir með næstum alla grafík, bara menu eftir og nokkrir smáhlutir, tekur enga stund. Þurfum að setja saman nokkur level og setja upp ferð á milli levela.
+
+## Söfn
+
+[A* Pathfinding Project](https://arongranberg.com/astar/)
