@@ -10,6 +10,10 @@
 
 [Verkefni 4 Detailed](https://clockify.me/bookmarks/5dcc83476afcf51b012b7fb5)
 
+[Verkefni 5 Summary](https://clockify.me/bookmarks/5de78a456afcf51b013f7ec0)
+
+[Verkefni 5 Detailed](https://clockify.me/bookmarks/5de78a579fbfdb5c529945b9)
+
 ## Myndband
 
 [Verkefni 3](https://youtu.be/UZzr34b-704)
