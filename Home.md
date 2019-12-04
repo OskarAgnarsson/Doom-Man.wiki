@@ -20,7 +20,7 @@
 
 [Verkefni 4](https://youtu.be/F_l409mVSgg)
 
-Við erum búnir með næstum alla grafík, bara menu eftir og nokkrir smáhlutir. Þurfum að setja saman nokkur level og setja upp ferð á milli levela. Einhver vinna eftir í óvinum.
+[Verkefni 5](https://youtu.be/j-GlHRO19TU)
 
 ## Söfn
 
